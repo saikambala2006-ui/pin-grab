@@ -1,0 +1,10 @@
+id          = "pin-grab"
+name        = "Pin Grab"
+icon        = "download-simple"
+size        = "small"
+run         = ["python", "main.py"]
+hotkey      = "ctrl+alt+shift+KeyP"
+page_size   = [568, 300]
+description = "Paste a Pinterest link, get the original photo or video saved to Downloads."
+author      = "Sai"
+version     = "1.0.0"
